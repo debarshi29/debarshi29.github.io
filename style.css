@@ -70,8 +70,6 @@ h3:not(.label){font-size:20px;line-height:1.3;letter-spacing:var(--ls2)}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:clip;margin-top:-57px;padding-top:57px}
-/* The network is the photograph: full bleed, clearing a space around the name. */
-#neurons{position:absolute;inset:56px 0 auto;z-index:-1;width:100%;height:calc(100% - 146px);-webkit-mask-image:radial-gradient(ellipse 48% 58% at 50% 46%,transparent 55%,#000);mask-image:radial-gradient(ellipse 48% 58% at 50% 46%,transparent 55%,#000)}
 .mark{position:absolute;right:-1%;bottom:-16%;z-index:-2;font:400 min(54vw,90vh)/1 var(--display);color:var(--mark);user-select:none;pointer-events:none}
 .hero-in{display:flex;flex-direction:column;min-height:calc(100svh - 57px);padding-top:32px}
 .hero-text{display:flex;flex-direction:column;align-items:center;margin-block:auto;text-align:center}
@@ -204,7 +202,6 @@ dialog[open]::backdrop{animation:fade .3s}
   .hero-foot>*{animation-delay:.8s}
   .hero-foot::before{transform-origin:0 0;animation:grow 1.6s var(--ease) .6s both}
   .mark{animation:mark 26s ease-in-out infinite alternate}
-  #neurons{animation:fade 2.4s ease both}
   @keyframes rise{from{opacity:0;transform:translateY(24px)}}
   @keyframes grow{from{transform:scaleX(0)}}
   @keyframes mark{from{opacity:.55}to{opacity:1;transform:scale(1.03) translateY(-1.5%)}}
@@ -245,10 +242,9 @@ body{font-variant-ligatures:none}
 .btn-primary,.ways a:first-child{border-color:#c2410c;background:#c2410c;color:#fff}
 .hero{margin-top:0;padding-top:0}
 .hero-in{min-height:0;padding-top:0}
-/* The yellow announcement strip, then the page; the network is Figure 1. */
-.hero-text{position:relative;align-items:flex-start;margin:0;padding-right:min(46%,500px);text-align:left}
-.hero .pill{width:calc(100% + min(85.2%,500px));margin-bottom:40px;padding:6px 12px;background:#fbca00;color:#000;font-weight:600;text-align:center}
-#neurons{inset:78px max(var(--gutter),calc(50% - 544px)) auto auto;width:440px;height:264px;border:1px solid #414141;-webkit-mask-image:none;mask-image:none}
+/* The yellow announcement strip, then the page. */
+.hero-text{position:relative;align-items:flex-start;margin:0;text-align:left}
+.hero .pill{width:100%;margin-bottom:40px;padding:6px 12px;background:#fbca00;color:#000;font-weight:600;text-align:center}
 h1{margin:0 0 24px;padding-left:16px;border-left:4px solid #f35815}
 .lead{max-width:62ch;color:var(--ink-muted)}
 .lead strong,.lead em{font-weight:700}
@@ -329,8 +325,7 @@ dialog{width:min(640px,calc(100vw - 32px));border-color:#414141}
   .nav-in{grid-template-columns:auto 1fr}
   .nav .btn{grid-area:1/2;height:44px}
   .lead{font-size:17px}
-  #neurons{height:170px;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
-  .hero-in{padding-top:160px}
+  .hero-in{padding-top:40px}
   .hero-foot{flex-direction:column;align-items:center;gap:8px;margin-top:40px;padding-bottom:28px}
   .roles{font-size:clamp(11.5px,3.4vw,14px)}
   .icons{margin:0}
@@ -363,10 +358,6 @@ dialog{width:min(640px,calc(100vw - 32px));border-color:#414141}
 
 /* ---------- Theme, responsive ---------- */
 @media (max-width:1023px){
-  .hero-text{padding-right:0}
-  .hero .pill{width:100%}
-  #neurons{inset:78px var(--gutter) auto;width:calc(100% - 2*var(--gutter));height:200px;-webkit-mask-image:none;mask-image:none}
-  .hero .pill{margin-bottom:264px}
   .skills>div:nth-child(3){margin-left:0}.skills>div:nth-child(n+3){margin-top:-1px}
 }
 @media (max-width:767px){
@@ -393,5 +384,5 @@ dialog{width:min(640px,calc(100vw - 32px));border-color:#414141}
   :root{color-scheme:light;--canvas:#fff;--s1:#fff;--s2:#fff;--ink:#000;--ink-muted:#222;--ink-subtle:#555;--hairline:#ccc}
   .js .more{grid-template-rows:1fr;visibility:visible;opacity:1}
   .js .reveal,.js .stat,.js .steps li{opacity:1!important;transform:none!important}
-  .nav,.mark,#neurons{display:none}
+  .nav,.mark{display:none}
 }
