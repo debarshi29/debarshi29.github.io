@@ -393,6 +393,62 @@
    "date": ""
   },
   {
+   "title": "Hidden in the Weights: Backdoors Against Tool-Using LLM Agents",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/hidden-llm-backdoors/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/f455716a-84f9-41fd-9a30-92e186796046.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Scaling Service-to-Service Authorization at Uber",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/service-to-service-authorization/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/be5ef237-be96-406a-8f27-6e0d25f0ad4b.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/uber-swe-benchmark/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/47f14f3d-a1bd-41b6-bc53-a3c390224988.png",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Scaling Workload Authentication at Uber",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/scaling-workload-authentication/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/90f60806-2a07-475e-9fd7-27e2ea90e65d.png",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/uber-data-lake/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/ce710295-23c9-4055-995d-7841bca75b5c.png",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/ai-vibe-coding/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/45398717-511b-4e96-98f8-0572fedde421.png",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "How Uber Validates Failover Resilience In Production",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/validating-production-failovers/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/666c5194-6244-489c-b0cc-925bc35da3f5.png",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Ready for Take-Off: Streamlining the Airport Experience",
+   "source": "Uber Engineering",
+   "url": "https://www.uber.com/in/en/blog/streamlining-the-airport-experience/",
+   "image": "https://tb-static.uber.com/prod/udam-assets/00ec8dc6-dbd9-4506-90f0-8769d2c6b460.png",
+   "date": "2026-12-01"
+  },
+  {
    "title": "Turn ideas into physical objects with Claude 3D Builds",
    "source": "Claude",
    "url": "https://claude.com/resources/articles/claude-3d-builds",

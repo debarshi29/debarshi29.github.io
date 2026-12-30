@@ -1,6 +1,7 @@
 """Update posts.json from the blogs and links in feeds.json. Standard library only.
 
 feeds.json   "feeds": [{"source", "url"}]   RSS or Atom feeds
+             add "page": true when the URL is a blog's own page, for a blog without a feed
              "links": ["https://..."] or [{"url", "source", "title"}]   single posts
 posts.json   "posts": what Shuffle draws from
              "picks": the read of the day for each IST date, set a week ahead
@@ -33,7 +34,10 @@ def warn(text):
 
 
 def get(url):
-    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; reading-list/1.0)"})
+    request = Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; reading-list/1.0)",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",  # Uber answers 406 without it
+    })
     with urlopen(request, timeout=25) as response:
         body = response.read(MAX_BYTES + 1)
         if len(body) > MAX_BYTES:
@@ -54,7 +58,11 @@ def clean(text):
 
 def day(text):
     text = (text or "").strip()
-    for parse in (parsedate_to_datetime, lambda t: datetime.fromisoformat(t.replace("Z", "+00:00"))):
+    for parse in (
+        parsedate_to_datetime,
+        lambda t: datetime.fromisoformat(t.replace("Z", "+00:00")),
+        lambda t: datetime.strptime(t, "%B %d, %Y"),
+    ):
         try:
             return parse(text).date().isoformat()
         except (ValueError, TypeError):
@@ -83,6 +91,46 @@ def read_feed(feed):
     if not posts:
         raise ValueError("no posts found")
     return posts
+
+
+class Cards(HTMLParser):
+    """Posts on a blog's own page: a link whose text is the title, directly followed by a date."""
+
+    def __init__(self):
+        super().__init__()
+        self.found, self.href, self.link, self.text = [], None, None, ""
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href, self.text = dict(attrs).get("href"), ""
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            if self.href and clean(self.text):
+                self.link = (self.href, clean(self.text))
+            self.href = None
+
+    def handle_data(self, data):
+        if self.href:
+            self.text += data
+        elif self.link and data.strip():
+            if day(data):
+                self.found.append((*self.link, day(data)))
+            self.link = None
+
+
+def read_blog_page(feed):
+    body, charset = get(feed["url"])
+    cards = Cards()
+    cards.feed(body.decode(charset, "replace"))
+    posts = {}
+    for href, title, when in cards.found:
+        url = web_url(href, feed["url"])
+        if url:
+            posts.setdefault(url, {"title": title, "source": feed["source"], "url": url, "image": None, "date": when})
+    if not posts:
+        raise ValueError("no posts found; the page may have changed")
+    return list(posts.values())
 
 
 class Meta(HTMLParser):
@@ -177,7 +225,7 @@ def main():
     today = datetime.now(IST).date()
 
     with ThreadPoolExecutor(8) as pool:
-        feeds = list(pool.map(lambda f: attempt(read_feed, f), config["feeds"]))
+        feeds = list(pool.map(lambda f: attempt(read_blog_page if f.get("page") else read_feed, f), config["feeds"]))
         links = list(pool.map(lambda l: attempt(read_link, l), config["links"]))
 
         posts = {}

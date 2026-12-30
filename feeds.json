@@ -7,6 +7,7 @@
     { "source": "Engineering at Meta", "url": "https://engineering.fb.com/feed/" },
     { "source": "Transformer Circuits", "url": "https://transformer-circuits.pub/feed.xml" },
     { "source": "Google Developers", "url": "https://developers.googleblog.com/rss/" },
+    { "source": "Uber Engineering", "url": "https://www.uber.com/in/en/blog/engineering/", "page": true },
     { "source": "Claude", "url": "https://claude.com/resources/articles/rss.xml" },
     { "source": "Cloudflare", "url": "https://blog.cloudflare.com/rss/" },
     { "source": "OpenAI Engineering", "url": "https://openai.com/news/engineering/rss.xml" },
