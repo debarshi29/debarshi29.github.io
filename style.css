@@ -5,10 +5,10 @@
 /* ---------- Tokens ---------- */
 :root{
   color-scheme:light;
-  --canvas:#fafafa;--s1:#fafafa;--s2:#fff;--s4:#ffe9dd;--hairline:#c1c1c1;--hairline-strong:#414141;
-  --ink:#000;--ink-muted:#414141;--ink-subtle:#6b6b6b;--link:#c2410c;--focus:#c2410c;--sel:#ffc9ab;--sel-ink:#000;
-  --line:#414141;--dash:#818181;--accent:#f35815;--cta:#c2410c;--strip:#c2410c;--strip-ink:#fff;--num:#c2410c;--sky:#f35815;--lift:2.5;
-  --hot:#c2410c;--hot-bg:#fff5ef;--fill:#111;--fill-ink:#fff;--bar:#ebebeb;
+  --canvas:#fafafa;--s1:#fafafa;--s2:#fff;--s4:#ddf2ff;--hairline:#c1c1c1;--hairline-strong:#414141;
+  --ink:#000;--ink-muted:#414141;--ink-subtle:#6b6b6b;--link:#0b6ec5;--focus:#0b6ec5;--sel:#fed54a;--sel-ink:#000;
+  --line:#414141;--dash:#818181;--accent:#f35815;--cta:#c2410c;--strip:#fbca00;--strip-ink:#000;--num:#c2410c;--sky:#fbca00;--lift:2.5;
+  --hot:#1e9de7;--hot-bg:#f3fbff;--fill:#111;--fill-ink:#fff;--bar:#ebebeb;
   --display:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--sans:var(--display);--mono:var(--display);
   --case:none;--hw:700;--ls1:0;--ls2:0;--h2:16px;--r:0px;--rb:0px;--mark:transparent;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -275,7 +275,7 @@ body{font-variant-ligatures:none}
 .btn-primary,.ways a:first-child{border-color:var(--cta);background:var(--cta);color:#fff}
 .hero{margin-top:0;padding-top:0}
 .hero-in{min-height:0;padding-top:0}
-/* The announcement strip, then the page. */
+/* The yellow announcement strip, then the page. */
 .hero-text{position:relative;align-items:flex-start;margin:0;text-align:left}
 .hero .pill{width:100%;margin-bottom:40px;padding:6px 12px;background:var(--strip);color:var(--strip-ink);font-weight:600;text-align:center}
 h1{margin:0 0 24px;padding-left:16px;border-left:4px solid var(--accent)}
