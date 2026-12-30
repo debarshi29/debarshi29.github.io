@@ -131,7 +131,7 @@
     if (/^https:\/\//.test(url)) Object.assign(node, { href: url, target: '_blank', rel: 'noopener' });
     return node;
   };
-  const load = (file) => fetch(file, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+  const load = (file) => window.lists[file].then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
 
   function readCard(item) {
     const card = el('article', 'read');

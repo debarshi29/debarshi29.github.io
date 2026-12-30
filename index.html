@@ -27,6 +27,9 @@
   try { theme = localStorage.getItem("theme"); } catch {}
   if (theme !== "dark" && theme !== "light") theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   root.classList.add("js");
+  // Ask for the Reading lists now, so they are there before anyone jumps to them.
+  window.lists = {};
+  for (const file of ["reads.json", "posts.json"]) (lists[file] = fetch(file, { cache: "no-cache" })).catch(() => {});
   root.dataset.theme = theme;
   if (theme === "dark") document.querySelector("meta[name=theme-color]").content = "#000000";
 })();
@@ -428,9 +431,9 @@
     <header class="head reveal"><p class="label">№4</p><h2>Reading</h2></header>
     <div class="body">
       <h3 class="label sub reveal">CURRENTLY READING</h3>
-      <div class="reads reveal" id="reads" data-more="reads"></div>
+      <div class="reads reveal" id="reads" data-more="reads"><p class="loading">Loading the reading list…</p></div>
       <div class="sub-row reveal"><h3 class="label sub">READ OF THE DAY</h3><button class="btn btn-ghost" type="button" id="shuffle" hidden>Shuffle</button></div>
-      <div class="reveal" id="daily" aria-live="polite"></div>
+      <div class="reveal" id="daily" aria-live="polite"><p class="loading">Loading today’s read…</p></div>
     </div>
   </div>
 </section>
