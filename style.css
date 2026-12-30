@@ -226,16 +226,17 @@ dialog[open]::backdrop{animation:fade .3s}
   @keyframes grow{from{transform:scaleX(0)}}
   @keyframes mark{from{opacity:.55}to{opacity:1;transform:scale(1.03) translateY(-1.5%)}}
 
-  .js .reveal:not(.in){opacity:0;transform:translateY(28px)}
-  .reveal{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+  /* Sections only slide into place: they are never hidden, so a jump or a capture shows them at once. */
+  .js .reveal:not(.in){transform:translateY(14px)}
+  .reveal{transition:transform .5s var(--ease)}
   .now>.reveal:nth-child(2),.skills>.reveal:nth-child(2){transition-delay:.08s}
   .now>.reveal:nth-child(3),.skills>.reveal:nth-child(3){transition-delay:.16s}
   .skills>.reveal:nth-child(4){transition-delay:.24s}
   /* Once arrived, hover responds without the stagger. */
   .now>.done,.skills>.done{transition-delay:0s!important}
   .now>.done:hover,.skills>.done:hover{transform:translateY(-3px)}
-  .js .stat{opacity:0;transform:scale(.88);transform-origin:right center;transition:opacity .9s,transform 1s var(--ease)}
-  .js .stat.in{opacity:1;transform:none}
+  .js .stat{transform:scale(.88);transform-origin:right center;transition:transform .6s var(--ease)}
+  .js .stat.in{transform:none}
 
   .roles{display:grid}
   .roles li{grid-area:1/1;opacity:0;white-space:nowrap;animation:role 12s ease infinite}
@@ -367,9 +368,17 @@ h3:not(.label),.main h3:not(.label){font-size:22px;line-height:1.3}
 .take::before{content:"> ";color:var(--accent)}
 .sub-row{display:flex;justify-content:space-between;align-items:center;margin:40px 0 12px;min-height:44px}
 .daily{display:grid;border:1px solid var(--line);background:var(--s1);transition:background-color .4s,border-color .4s}
-.daily.has-image{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.daily.has-image{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.has-image .daily-text{border-left:1px solid var(--line)}
 .daily:hover{border-color:var(--hot);background:var(--hot-bg)}
-.daily img{display:block;width:100%;height:100%;max-height:340px;object-fit:cover;border-right:1px solid var(--line)}
+/* Blogs use every shape of image; script.js marks the ones that nearly fit as snug. White shows through transparent diagrams. */
+.daily-pic{position:relative;overflow:hidden}
+.daily-pic.ready{background:#fff}
+.daily-pic:not(.ready) img{visibility:hidden}
+.daily-pic::before{content:"";display:block;padding-top:52.6%} /* at least 1.9:1, and as tall as the text */
+.daily-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.daily-pic.snug .whole{object-fit:cover}
+.daily-pic .blur{object-fit:cover;transform:scale(1.15);filter:blur(18px)}
 .daily-text{display:flex;flex-direction:column;gap:16px;min-width:0;padding:32px;overflow-wrap:anywhere}
 .daily h3:not(.label){font-size:clamp(24px,3vw,34px);line-height:1.2}
 .daily .link{margin-top:auto}
@@ -488,6 +497,8 @@ h3:not(.label),.main h3:not(.label){font-size:22px;line-height:1.3}
 @media (max-width:1023px){
   .nav-links a::before{margin:0 5px}
   .reads{grid-template-columns:1fr}.read{margin:-1px 0 0}
+  .daily.has-image{grid-template-columns:minmax(0,1fr)}
+  .has-image .daily-text{border-left:0;border-top:1px solid var(--line)}
   .skills>div:nth-child(3){margin-left:0}.skills>div:nth-child(n+3){margin-top:-1px}
 }
 @media (max-width:767px){
@@ -509,8 +520,6 @@ h3:not(.label),.main h3:not(.label){font-size:22px;line-height:1.3}
   .skills ul{display:block;margin-top:4px}.skills li{display:inline}.skills li::before{content:none}.skills li:not(:last-child)::after{content:", "}
   .trace{padding:16px;white-space:pre-line}.trace b{display:block}
   .read h3 a{display:block;padding-block:6px}
-  .daily.has-image{grid-template-columns:minmax(0,1fr)}
-  .daily img{height:auto;aspect-ratio:1.91;border-right:0;border-bottom:1px solid var(--line)}
   .daily-text{padding:20px 16px}
   .steps ol{flex-direction:column;align-items:flex-start;gap:0}.steps li{margin:-1px 0 0}
   .callout{padding:20px 16px}

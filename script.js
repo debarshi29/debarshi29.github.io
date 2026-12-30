@@ -188,13 +188,25 @@
   function postCard(post, when, image) {
     const card = linkTo(el('a', 'daily'), post.url);
     if (image) {
-      const img = el('img');
-      img.alt = '';
-      img.referrerPolicy = 'no-referrer';
-      img.onerror = () => { img.remove(); card.classList.remove('has-image'); };
-      img.src = image;
+      // An image close to the frame's shape fills it. Any other is shown whole, on a blurred copy of itself.
+      const picture = el('div', 'daily-pic');
+      for (const layer of ['blur', 'whole']) {
+        const img = el('img', layer);
+        img.alt = '';
+        img.referrerPolicy = 'no-referrer';
+        img.onerror = () => { picture.remove(); card.classList.remove('has-image'); };
+        img.src = image;
+        picture.append(img);
+      }
+      const whole = picture.lastChild;
+      const fit = () => {
+        const off = whole.naturalWidth / whole.naturalHeight / (picture.clientWidth / picture.clientHeight);
+        picture.classList.toggle('snug', off > 0.88 && off < 1.12);
+      };
+      whole.onload = () => { fit(); picture.classList.add('ready'); };
+      new ResizeObserver(fit).observe(picture);
       card.classList.add('has-image');
-      card.append(img);
+      card.append(picture);
     }
     const text = el('div', 'daily-text');
     text.append(el('p', 'label', `${post.source} · ${when}`), el('h3', '', post.title), el('span', 'link', 'Read the post ↗'));
@@ -231,7 +243,7 @@
     // Without a pick for today (no update for a week), the date still gives everyone the same post.
     let current = posts.find((p) => p.url === picks[today]) || posts[Date.parse(today) / 864e5 % posts.length];
     if (!current) throw new Error('no posts');
-    show(current, new Date(today).toLocaleDateString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }));
+    show(current, 'Picked for ' + new Date(today).toLocaleDateString('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'long' }));
     shuffle.hidden = posts.length < 2;
     shuffle.addEventListener('click', () => {
       const others = posts.filter((p) => p !== current);
@@ -486,7 +498,7 @@
       if (!isIntersecting) continue;
       reveal.unobserve(target);
       target.classList.add('in');
-      setTimeout(() => target.classList.add('done'), 1300);
+      setTimeout(() => target.classList.add('done'), 700);
     }
   }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
   document.querySelectorAll('.reveal').forEach((el) => reveal.observe(el));
