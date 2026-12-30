@@ -74,13 +74,19 @@ h3:not(.label){font-size:20px;line-height:1.3;letter-spacing:var(--ls2)}
 #progress{position:fixed;inset:0 0 auto;z-index:11;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:0 0;pointer-events:none}
 
 /* ---------- Cursor: a dot, and a ring that trails it ---------- */
-#cur-dot,#cur-ring{position:fixed;top:0;left:0;z-index:99;border-radius:50%;pointer-events:none;opacity:0;mix-blend-mode:difference;transition:width .35s var(--ease),height .35s var(--ease),opacity .3s}
-#cur-dot{width:6px;height:6px;background:#fff}
-#cur-ring{width:28px;height:28px;border:1px solid rgb(255 255 255/.45)}
+/* A camera's focus frame for a cursor. script.js wraps the corners around whatever is clickable;
+   over the photo they turn into a viewfinder, and a click takes a picture. */
+#cur-dot,#cur-ring{position:fixed;top:0;left:0;z-index:99;pointer-events:none;opacity:0}
 .cur-on #cur-dot,.cur-on #cur-ring{opacity:1}
 .cur-on body,.cur-on body :not(dialog,dialog *){cursor:none}
-.cur-hover #cur-ring{width:48px;height:48px}
-.cur-down #cur-ring{width:20px;height:20px}
+#cur-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff;mix-blend-mode:difference}
+#cur-ring{--k:var(--accent);--n:9px;--c:var(--k) 0 var(--n),#0000 0 calc(100% - var(--n)),var(--k) 0;
+  background:linear-gradient(90deg,var(--c)) top/100% 2px,linear-gradient(90deg,var(--c)) bottom/100% 2px,linear-gradient(var(--c)) left/2px 100%,linear-gradient(var(--c)) right/2px 100%;background-repeat:no-repeat}
+.cur-photo #cur-ring{--k:#fff;--n:14px;filter:drop-shadow(0 0 1px #000)}
+.cur-photo #cur-dot{mix-blend-mode:normal;box-shadow:0 0 2px #000}
+.me div{position:relative}
+.me .snap::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;animation:snap .5s ease-out}
+@keyframes snap{from{opacity:.95}}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:clip;margin-top:-57px;padding-top:57px}

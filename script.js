@@ -523,28 +523,63 @@
     });
   });
 
-  /* ---------- Pointer: trailing cursor ---------- */
+  /* ---------- Pointer: a focus frame that wraps whatever is clickable ---------- */
   if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduced) {
     const dot = document.getElementById('cur-dot');
     const ring = document.getElementById('cur-ring');
-    const place = (el, x, y) => { el.style.translate = `calc(${x}px - 50%) calc(${y}px - 50%)`; };
-    let mx = 0, my = 0, rx = 0, ry = 0, trailing = 0;
-    const trail = () => {
-      rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
-      place(ring, rx, ry);
-      trailing = Math.hypot(mx - rx, my - ry) > 0.1 ? requestAnimationFrame(trail) : 0;
+    let mx = 0, my = 0, box = null, down = false, frame = 0;
+    const around = (w, h) => [mx - w / 2, my - h / 2, w, h];
+    const follow = () => {
+      frame = 0;
+      if (!root.classList.contains('cur-on')) { box = null; return; }
+      const under = document.elementFromPoint(mx, my);
+      const onPhoto = !!under?.closest('.me div');
+      const target = onPhoto ? null : under?.closest('a,button:not(.toggle),.row');
+      root.classList.toggle('cur-photo', onPhoto);
+      let to = onPhoto ? around(92, 68) : around(28, 28);
+      let gap = 0;
+      if (target) {
+        const { left, top, width, height } = target.getBoundingClientRect();
+        to = [left, top, width, height];
+        gap = target.matches('.row') ? -6 : 5; // inside a card, outside a button
+      }
+      if (down) gap -= 4;
+      to = [to[0] - gap, to[1] - gap, to[2] + 2 * gap, to[3] + 2 * gap];
+      box = box ? box.map((value, i) => value + (to[i] - value) * 0.24) : to;
+      ring.style.translate = `${box[0]}px ${box[1]}px`;
+      ring.style.width = `${box[2]}px`;
+      ring.style.height = `${box[3]}px`;
+      // A target can still move or grow under a still pointer, so keep watching it.
+      if (target || box.some((value, i) => Math.abs(value - to[i]) > 0.1)) wake();
     };
+    const wake = () => { if (!frame) frame = requestAnimationFrame(follow); };
     addEventListener('pointermove', (e) => {
       if (e.pointerType !== 'mouse') { root.classList.remove('cur-on'); return; }
       mx = e.clientX; my = e.clientY;
-      if (!root.classList.contains('cur-on')) { rx = mx; ry = my; }
       root.classList.toggle('cur-on', !dialog.open);
-      root.classList.toggle('cur-hover', !!e.target.closest?.('a,button,.row,h1'));
-      place(dot, mx, my);
-      if (!trailing) trailing = requestAnimationFrame(trail);
+      dot.style.translate = `${mx}px ${my}px`;
+      wake();
     }, { passive: true });
-    addEventListener('pointerdown', () => root.classList.add('cur-down'));
-    addEventListener('pointerup', () => root.classList.remove('cur-down'));
+    addEventListener('scroll', wake, { passive: true });
+
+    const photo = document.querySelector('.me div');
+    const caption = document.querySelector('.me figcaption');
+    const takes = [
+      'The author, holding still.',
+      'The author, overexposed.',
+      'The author, eyes closed.',
+      'Out of film. Hire me live.',
+    ];
+    let shot = 0;
+    photo.addEventListener('click', () => {
+      photo.classList.remove('snap');
+      void photo.offsetWidth; // restarts the flash
+      photo.classList.add('snap');
+      if (shot < takes.length) caption.textContent = `Fig. ${shot + 2}. ${takes[shot++]}`;
+    });
+    addEventListener('pointerdown', () => { down = true; wake(); });
+    addEventListener('pointerup', () => { down = false; wake(); });
+    addEventListener('pointercancel', () => { down = false; wake(); });
     root.addEventListener('mouseleave', () => root.classList.remove('cur-on'));
   }
 })();
