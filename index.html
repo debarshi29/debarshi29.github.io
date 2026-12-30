@@ -8,7 +8,18 @@
 <meta name="theme-color" content="#fafafa">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23f35815'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23000000' text-anchor='middle'%3EDC%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="fonts/Fraunces-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(() => {
+  const root = document.documentElement;
+  let theme;
+  try { theme = localStorage.getItem("theme"); } catch {}
+  if (theme !== "dark" && theme !== "light") theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  root.classList.add("js");
+  root.dataset.theme = theme;
+  if (theme === "dark") document.querySelector("meta[name=theme-color]").content = "#000000";
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
@@ -18,6 +29,9 @@
   <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 6.5L21 6"/></symbol>
   <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7a10.3 10.3 0 0 0-3.26 20.07c.52.1.7-.22.7-.5v-1.9c-2.86.62-3.47-1.22-3.47-1.22-.47-1.19-1.15-1.5-1.15-1.5-.94-.64.07-.63.07-.63 1.04.07 1.58 1.07 1.58 1.07.92 1.58 2.42 1.12 3.01.86.09-.67.36-1.12.65-1.38-2.28-.26-4.68-1.14-4.68-5.07 0-1.12.4-2.04 1.06-2.76-.11-.26-.46-1.3.1-2.72 0 0 .87-.28 2.85 1.05a9.9 9.9 0 0 1 5.19 0c1.98-1.33 2.85-1.05 2.85-1.05.56 1.42.21 2.46.1 2.72.66.72 1.06 1.64 1.06 2.76 0 3.94-2.4 4.81-4.69 5.06.37.32.7.94.7 1.9v2.82c0 .28.19.6.71.5A10.3 10.3 0 0 0 12 1.7z"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9.75h4v11.25H3V9.75zM9.5 9.75h3.83v1.54h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-4.98c0-1.19-.02-2.72-1.72-2.72-1.72 0-1.98 1.3-1.98 2.63V21h-4V9.75z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></symbol>
+  <symbol id="i-ferris" viewBox="0 0 64 40"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M17 29l-6 7M23 32l-3 6M47 29l6 7M41 32l3 6M14 22L8 16M50 22l6-6"/></g><path fill="currentColor" d="M12 24l3-4-1-4 5-1 1-4 5 1 3-4 4 3 4-3 3 4 5-1 1 4 5 1-1 4 3 4c-4 7-11 10-20 10S16 31 12 24z"/><path fill="currentColor" d="M9 17C3 17 1 11 3 5l4 5 3-6c4 4 4 12-1 13zM55 17c6 0 8-6 6-12l-4 5-3-6c-4 4-4 12 1 13z"/><circle cx="26" cy="19" r="4" fill="#fff"/><circle cx="38" cy="19" r="4" fill="#fff"/><circle cx="27" cy="19.5" r="2" fill="#000"/><circle cx="37" cy="19.5" r="2" fill="#000"/><path d="M28 27q4 3 8 0" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4"/><path d="M9 12.5h6M9 16h6M9 9h2"/></symbol>
 </svg>
 
@@ -27,13 +41,18 @@
     <nav class="nav-links" aria-label="Sections">
       <a href="#ch-now">Index</a>
       <a href="#ch-proj">Works</a>
+      <a href="#ch-read">Reading</a>
       <a href="#ch-notes">Notes</a>
       <a href="#ct">Contact</a>
     </nav>
-    <button class="btn btn-ghost" type="button" data-palette title="Command palette"><span class="keys">⌘K</span><span class="touch">Index</span></button>
+    <div class="tools">
+      <button class="btn btn-ghost theme" type="button" id="theme" aria-label="Switch theme"><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="btn btn-ghost" type="button" data-palette title="Command palette"><span class="keys">⌘K</span><span class="touch">Index</span></button>
+    </div>
   </div>
 </header>
 
+<p id="toast" role="status"></p>
 <div id="progress" aria-hidden="true"></div>
 <div id="cur-ring" aria-hidden="true"></div><div id="cur-dot" aria-hidden="true"></div>
 
@@ -51,6 +70,7 @@
       <a class="btn btn-primary" href="resume.pdf">Résumé</a>
       <a class="btn btn-ghost" href="#ct">Contact</a>
     </div>
+    <figure class="me"><div><img src="images/me.jpg" width="460" height="460" alt="Mirror photo of Debarshi in a red and black cap, face hidden behind a red phone"></div><figcaption>Fig. 1. The author, behind the lens.</figcaption></figure>
     </div>
     <div class="hero-foot">
       <ul class="roles">
@@ -74,7 +94,7 @@
     <div class="body">
     <div class="now">
       <div class="reveal"><h3 class="label">BUILDING</h3><p>Agentic systems for supply chain at EY, and demand forecasting models alongside them — for a global CPG client across 40+ countries.</p></div>
-      <div class="reveal"><h3 class="label">STUDYING</h3><p>Mechanistic interpretability — circuits, superposition, and what attention heads are actually computing.</p></div>
+      <div class="reveal"><h3 class="label">STUDYING</h3><p>Mechanistic interpretability — circuits, superposition, and what attention heads are actually computing.<button class="fn" type="button" aria-expanded="false" aria-controls="fn-1" aria-label="Footnote 1">[1]</button></p><small class="fn-note" id="fn-1" hidden>[1] Ongoing. The heads have not returned my calls.</small></div>
       <div class="reveal"><h3 class="label">OPEN TO</h3><p>Freelance GenAI engineering, research collaborations, and interesting conversations.</p></div>
     </div>
     <p class="label after">UPDATED · OCTOBER 2026</p>
@@ -85,14 +105,14 @@
 <section class="band" id="ch-exp">
   <div class="wrap chapter">
     <header class="head reveal"><p class="label">№2</p><h2>Experience</h2></header>
-    <div class="works">
+    <div class="works" data-more="roles">
 
     <article class="work reveal">
         <div class="row">
           <div class="top"><p class="pill">Ernst &amp; Young LLP</p><p class="label">JULY 2026 — PRESENT</p><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Associate Consultant"></button></div>
           <div class="main">
           <h3>Associate Consultant</h3>
-          <p>Agentic supply planner and demand forecasting models for a global CPG client's Digital Supply Planner program, live across 40+ countries.</p>
+          <p>Agentic supply planner and demand forecasting models for a global CPG client's Digital Supply Planner program, live across 40+ countries.<button class="fn" type="button" aria-expanded="false" aria-controls="fn-2" aria-label="Footnote 2">[2]</button></p><small class="fn-note" id="fn-2" hidden>[2] One orchestrator, ten sub-agents. Yes, it is middle management.</small>
         <ul class="tags"><li>Multi-Agent Systems</li><li>LLMOps</li><li>MLOps</li><li>Azure</li><li>Databricks</li><li>PySpark</li><li>GCP</li><li>Time-Series Forecasting</li><li>Machine Learning</li></ul>
           </div>
           <div class="stat"><p class="num">6.5K+</p><p class="label">HOURS OF MANUAL<br>PLANNING ELIMINATED</p></div>
@@ -165,23 +185,58 @@
 <section class="band" id="ch-proj">
   <div class="wrap chapter">
     <header class="head reveal"><p class="label">№3</p><h2>Selected Works</h2></header>
-    <div class="works">
+    <div class="works" data-more="projects" data-first="3">
 
       <article class="work reveal">
         <div class="row">
-          <div class="top"><p class="label">№1 — AGENTIC MEMORY</p><a class="repo" href="https://github.com/debarshi29/mnemos" target="_blank" rel="noopener" aria-label="GitHub repository: Mnemos" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Mnemos: Agentic Memory with Provenance-Tracked Consolidation"></button></div>
+          <div class="top"><p class="label">№1 — CODING AGENT</p><a class="repo" href="https://github.com/debarshi29/kyklops" target="_blank" rel="noopener" aria-label="GitHub repository: Kyklops" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Kyklops: A Terminal Coding Agent for Any Model"></button></div>
+          <div class="main">
+          <h3>Kyklops: A Terminal Coding Agent for Any Model</h3>
+          <ul class="points">
+            <li>One eye on your code, any brain behind it: reads, edits, runs and checks its own work on Claude, Gemini, GPT or a small model on your own GPU.</li>
+          </ul>
+          <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>MCP</li><li>LSP</li><li>Ollama</li><li>Ink</li></ul>
+          </div>
+          <div class="stat"><p class="num">5</p><p class="label">MODEL BACKENDS</p></div>
+        </div>
+        <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Robustness layer that makes 3B–8B local models usable: broken tool calls are repaired, near-miss edits still apply, and every edit is checked.</li>
+            <li>Asks before it edits or runs anything, and always before destructive commands. Every file is snapshotted first, so code and conversation can be rewound to any prompt.</li>
+            <li>Subagents, MCP servers, hooks, language servers and a debugger, plus an eval suite that scores models on seeded bugs and a LoRA pipeline that learns from your own sessions. 700+ automated tests.</li>
+          </ul>
+          <div class="steps"><ol>
+              <li>prompt</li>
+              <li><b>→</b> model</li>
+              <li><b>→</b> permission check</li>
+              <li><b>→</b> tool call</li>
+              <li><b>→</b> post-edit check</li>
+              <li><b>→</b> done, or rewind</li>
+            </ol></div>
+          <div class="cols">
+            <div><h4 class="label">Architecture</h4><p>The agent loop is an async generator of events that knows nothing about the interface, so the terminal UI, headless mode, SDK, web UI and VS Code extension all share one core. A neutral message layer sits between that loop and each model provider.</p></div>
+            <div><h4 class="label">Key Innovation</h4><p>Permission is decided in a fixed order: deny rules first, then a destructive-command guard no mode can switch off, then the mode and your own rules. A project’s settings can add rules but never remove yours.</p></div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work reveal">
+        <div class="row">
+          <div class="top"><p class="label">№2 — AGENTIC MEMORY</p><a class="repo" href="https://github.com/debarshi29/mnemos" target="_blank" rel="noopener" aria-label="GitHub repository: Mnemos" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Mnemos: Agentic Memory with Provenance-Tracked Consolidation"></button></div>
           <div class="main">
           <h3>Mnemos: Agentic Memory with Provenance-Tracked Consolidation</h3>
           <ul class="points">
             <li>Self-hosted agentic memory with a LangGraph-orchestrated "sleep cycle" that extracts, deduplicates, and contradiction-checks facts from episodic history.</li>
-            <li>Decay-ranked retrieval, LLM-based contradiction resolution, and EMA confidence updates, preserving permanent provenance chains.</li>
-            <li>Memory operations shipped as MCP tools for Claude Desktop / Cursor, with a React frontend for chat, memory inspection, and roadmap planning — tested against 20 multi-session eval scripts.</li>
           </ul>
           <ul class="tags"><li>LangGraph</li><li>MCP</li><li>Qdrant</li><li>FastAPI</li><li>React</li></ul>
           </div>
           <div class="stat"><p class="num">3</p><p class="label">MEMORY TIERS</p></div>
         </div>
         <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Decay-ranked retrieval, LLM-based contradiction resolution, and EMA confidence updates, preserving permanent provenance chains.</li>
+            <li>Memory operations shipped as MCP tools for Claude Desktop / Cursor, with a React frontend for chat, memory inspection, and roadmap planning — tested against 20 multi-session eval scripts.</li>
+          </ul>
           <div class="steps"><ol>
               <li>raw event</li>
               <li><b>→</b> extraction agent</li>
@@ -198,78 +253,87 @@
 
       <article class="work reveal">
         <div class="row">
-          <div class="top"><p class="label">№2 — MULTI-AGENT RAG</p><a class="repo" href="https://github.com/debarshi29/FinSight" target="_blank" rel="noopener" aria-label="GitHub repository: FinSight" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: FinSight: Regulatory-Grade Financial Intelligence"></button></div>
+          <div class="top"><p class="label">№3 — SELF-EVOLVING AGENTS</p><a class="repo" href="https://github.com/debarshi29/cambium" target="_blank" rel="noopener" aria-label="GitHub repository: Cambium" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Cambium: A Self-Evolving Agent, Gated and Measured"></button></div>
           <div class="main">
-          <h3>FinSight: <span class="nb">Regulatory-Grade</span> Financial Intelligence</h3>
+          <h3>Cambium: A Self-Evolving Agent, Gated and Measured</h3>
           <ul class="points">
-            <li>Six-stage multi-agent pipeline (Planner, Retriever, Analyst, Auditor, Comparator, Synthesizer) built as a LangGraph StateGraph, with hybrid BM25 + dense retrieval and cross-encoder reranking.</li>
-            <li>Deterministic currency normalizer that eliminates LLM arithmetic hallucination.</li>
-            <li>Entailment-checking Auditor agent hard-blocks unverifiable claims; a Qdrant-backed session and cross-session memory layer biases query planning while staying fully outside the claims/citations path, preserving auditability.</li>
+            <li>An agent that grows its own library of skills and prompts, where nothing gets in without passing a verified reuse check on a second task.</li>
           </ul>
-          <ul class="tags"><li>LangGraph</li><li>RAG</li><li>Qdrant</li><li>Groq</li></ul>
+          <ul class="tags"><li>Python</li><li>LLM Agents</li><li>MLflow</li><li>Docker</li><li>Evals</li></ul>
           </div>
-          <div class="stat"><p class="num">6</p><p class="label">AGENT STAGES</p></div>
+          <div class="stat"><p class="num">20/20</p><p class="label">HELD-OUT TASKS,<br>UP FROM 3</p></div>
         </div>
         <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Held-out tasks solved rose from 3 to 20 of 20, but only when skills and prompts evolved together; either one alone stayed at 3. Measured with a deterministic scripted agent, to isolate the library from the model.</li>
+            <li>The admission gate rejected a planted reward-hacking skill both times it was proposed.</li>
+            <li>After 25 generations of redundant proposals, curation held the library to 20 active skills with 100% recall@2, against 117 skills and 71% without it.</li>
+          </ul>
           <div class="steps"><ol>
-              <li>filing</li>
-              <li><b>→</b> hybrid retrieval</li>
-              <li><b>→</b> analyst</li>
-              <li><b>→</b> auditor (entailment)</li>
-              <li><b>→</b> comparator</li>
-              <li><b>→</b> cited answer</li>
+              <li>plan</li>
+              <li><b>→</b> act in sandbox</li>
+              <li><b>→</b> verify</li>
+              <li><b>→</b> reflect</li>
+              <li><b>→</b> extract skill</li>
+              <li><b>→</b> admission gate</li>
             </ol></div>
           <div class="cols">
-            <div><h4 class="label">Architecture</h4><p>Six-stage LangGraph StateGraph pipeline over Infosys/TCS/Wipro filings — hybrid BM25 + dense retrieval with RRF fusion, cross-encoder reranking, and a five-signal source confidence model feeding every downstream agent.</p></div>
-            <div><h4 class="label">Key Innovation</h4><p>An entailment-checking Auditor agent hard-blocks unverifiable claims before they reach the user, paired with a deterministic currency/unit normalizer — eliminating the two biggest hallucination vectors in financial RAG.</p></div>
+            <div><h4 class="label">Architecture</h4><p>A fixed plan, act, verify, reflect, extract loop. Only the versioned skill and prompt libraries around it evolve, and candidate code runs in a hardened subprocess or a Docker sandbox with no network.</p></div>
+            <div><h4 class="label">Key Innovation</h4><p>The library itself is what gets measured: admission, retrieval and curation are each scored separately. Live models run through the same loop, and record and replay makes those runs reproducible offline.</p></div>
           </div>
         </div></div>
       </article>
 
       <article class="work reveal">
         <div class="row">
-          <div class="top"><p class="label">№3 — IEEE PUBLISHED · 2025</p><a class="repo" href="https://github.com/debarshi29/Real-Time-Trade-Settlement-for-the-US-Market" target="_blank" rel="noopener" aria-label="GitHub repository: Real-Time Trade Settlement" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Real-Time (T+0) Trade Settlement"></button></div>
+          <div class="top"><p class="label">№4 — CODE COMPREHENSION</p><a class="repo" href="https://github.com/debarshi29/scholia" target="_blank" rel="noopener" aria-label="GitHub repository: Scholia" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Scholia: Practice for AI-Assisted Code Interviews"></button></div>
           <div class="main">
-          <h3>Real-Time (T+0) Trade Settlement</h3>
+          <h3>Scholia: Practice for AI-Assisted Code Interviews</h3>
           <ul class="points">
-            <li>Architected a 4-node permissioned blockchain network (Hyperledger Besu, IBFT-2) for atomic delivery-versus-payment settlement of tokenized securities.</li>
-            <li>Integrated LangGraph compliance/liquidity agents with SHAP/LIME explainability and XGBoost fraud detection, cutting counterparty risk by 91.7%.</li>
-            <li>Reduced the settlement cycle from the industry-standard T+2 to real-time (T+0) via deterministic smart-contract execution, eliminating counterparty exposure windows.</li>
+            <li>Hands you an unfamiliar source file with a real, once-fixed bug and a deliberately limited assistant, then grades what you found against the maintainers’ own fix.</li>
           </ul>
-          <ul class="tags"><li>Agentic AI</li><li>Hyperledger Besu</li><li>Fraud Detection</li><li>XAI</li></ul>
+          <ul class="tags"><li>FastAPI</li><li>React</li><li>Ollama</li><li>Gemini</li><li>SQLite</li><li>Docker</li></ul>
           </div>
-          <div class="stat"><p class="num">91.7%</p><p class="label">COUNTERPARTY RISK,<br>REDUCED</p></div>
+          <div class="stat"><p class="num">12</p><p class="label">QUESTIONS PER SESSION,<br>BY DEFAULT</p></div>
         </div>
         <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Problems built from SWE-bench Lite and BugsInPy fixes in projects such as scikit-learn, Keras and pandas, plus algorithm problems with planted bugs caught by real tests.</li>
+            <li>Line overlap decides whether you found the bug, never a model. An LLM judge only scores the explanation and the fix, and audits whether the assistant misled you.<button class="fn" type="button" aria-expanded="false" aria-controls="fn-3" aria-label="Footnote 3">[3]</button><small class="fn-note" id="fn-3" hidden>[3] Never let a language model mark its own homework.</small></li>
+            <li>Local-first: sessions and history stay on your machine, and your miss rate per bug category picks the next problem.</li>
+          </ul>
           <div class="steps"><ol>
-              <li>trade</li>
-              <li><b>→</b> compliance agents (llama 3.2)</li>
-              <li><b>→</b> fraud score (xgboost)</li>
-              <li><b>→</b> ibft-2 consensus</li>
-              <li><b>→</b> settled &lt; 2s</li>
+              <li>unfamiliar file</li>
+              <li><b>→</b> ask within budget</li>
+              <li><b>→</b> flag the bug</li>
+              <li><b>→</b> line-overlap match</li>
+              <li><b>→</b> LLM judge</li>
+              <li><b>→</b> debrief</li>
             </ol></div>
           <div class="cols">
-            <div><h4 class="label">Architecture</h4><p>4-node Hyperledger Besu network with IBFT-2 Byzantine Fault Tolerant consensus. LangGraph state machines orchestrate pre-trade compliance via Llama 3.2 function-calling, with on-chain settlement finality under 2 seconds.</p></div>
-            <div><h4 class="label">Key Innovation</h4><p>Fraud detection runs entirely off-chain — XGBoost scores each trade before it touches the ledger, with SHAP and LIME as the explainability layer. The 91.7% risk reduction was benchmarked against baseline settlement workflows.</p></div>
+            <div><h4 class="label">Architecture</h4><p>A React and Monaco front end over FastAPI and SQLite. A local Qwen2.5-Coder model plays the limited assistant; Gemini judges, and only ever receives open-source problem code.</p></div>
+            <div><h4 class="label">Key Innovation</h4><p>Every assistant call goes through one proxy that enforces the token cap and question budget. The constrained assistant sees only the lines you select, and the answer key never reaches the browser before you submit.</p></div>
           </div>
         </div></div>
       </article>
 
       <article class="work reveal">
         <div class="row">
-          <div class="top"><p class="label">№4 — GNN + MULTI-AGENT</p><a class="repo" href="https://github.com/debarshi29" target="_blank" rel="noopener" aria-label="GitHub repository: Graph-Structured DL" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Graph-Structured DL &amp; Multi-Agent Decisions"></button></div>
+          <div class="top"><p class="label">№5 — GNN + MULTI-AGENT</p><a class="repo" href="https://github.com/debarshi29" target="_blank" rel="noopener" aria-label="GitHub repository: Graph-Structured DL" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Graph-Structured DL &amp; Multi-Agent Decisions"></button></div>
           <div class="main">
           <h3>Graph-Structured DL &amp; Multi-Agent Decisions</h3>
           <ul class="points">
             <li>Proposed THGNN-MaGNet, a hybrid GNN (GRU-MAGE encoder, Sparse MoE, temporal-causal + global probabilistic hypergraphs) trained with a differentiable Spearman IC loss on NIFTY 500.</li>
-            <li>Rank-IC 0.0398 (+95% over baseline), ICIR 0.420, and Sharpe 3.71 on a 583-day holdout backtest.</li>
-            <li>Orchestrated a six-agent LangGraph pipeline (GNN, sentiment, risk, macro, LLM report agents) with sub-45s end-to-end inference.</li>
           </ul>
           <ul class="tags"><li>GNN</li><li>Hypergraph Learning</li><li>LangGraph</li><li>FinBERT</li><li>PyTorch</li></ul>
           </div>
           <div class="stat"><p class="num">+95%</p><p class="label">RANK-IC OVER<br>BASELINE</p></div>
         </div>
         <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Rank-IC 0.0398 (+95% over baseline), ICIR 0.420, and Sharpe 3.71 on a 583-day holdout backtest.</li>
+            <li>Orchestrated a six-agent LangGraph pipeline (GNN, sentiment, risk, macro, LLM report agents) with sub-45s end-to-end inference.</li>
+          </ul>
           <div class="steps"><ol>
               <li>prices</li>
               <li><b>→</b> MAGE encoder</li>
@@ -285,10 +349,42 @@
         </div></div>
       </article>
 
-      
       <article class="work reveal">
         <div class="row">
-          <div class="top"><p class="label">№5 — MARL</p><a class="repo" href="https://github.com/debarshi29/Deep-Reinforcement-Learning-DA346/tree/main/DRL_Final%20Project" target="_blank" rel="noopener" aria-label="GitHub repository: NET-LINK" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: NET-LINK: Self-Healing Drone Swarms"></button></div>
+          <div class="top"><p class="label">№6 — DISTRIBUTED SYSTEMS</p><a class="repo" href="https://github.com/debarshi29/concord" target="_blank" rel="noopener" aria-label="GitHub repository: Concord" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Concord: Idempotent Webhook Reconciler"></button></div>
+          <div class="main">
+          <h3>Concord: Idempotent Webhook Reconciler</h3>
+          <ul class="points">
+            <li>Receives webhooks that arrive twice, out of order, corrupted or not at all, and still applies every change exactly once, in order.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>OpenTelemetry</li><li>Hypothesis</li></ul>
+          </div>
+          <div class="stat"><p class="num">0</p><p class="label">DUPLICATE EFFECTS,<br>1,000 CHAOS RUNS</p></div>
+        </div>
+        <div class="more"><div class="more-in">
+          <ul class="points rest">
+            <li>Converged in all 1,000 seeded chaos runs with zero duplicate effects; a naive handler under the same traffic converged in none and produced 3,124 duplicates.</li>
+            <li>Retries with backoff and jitter, a dead-letter queue you can re-drive, and a reconciler that repaired all 1,968 records that had drifted from the source.</li>
+            <li>219 tests at 97% coverage against a real Postgres, with 182 of 183 mutants killed in the decision modules.</li>
+          </ul>
+          <div class="steps"><ol>
+              <li>webhook</li>
+              <li><b>→</b> verify signature</li>
+              <li><b>→</b> write-ahead, then 202</li>
+              <li><b>→</b> version in order?</li>
+              <li><b>→</b> apply once</li>
+              <li><b>→</b> reconcile drift</li>
+            </ol></div>
+          <div class="cols">
+            <div><h4 class="label">Architecture</h4><p>Postgres is the write-ahead log, work queue, ledger and state store at once, so a single transaction covers the claim, the state change and the idempotency record. Workers claim events with SKIP LOCKED and serialise per record.</p></div>
+            <div><h4 class="label">Key Innovation</h4><p>Gaps in the version sequence are buffered for a bounded window, then parked with an alert, so one bad event stalls only its own record. Calls to outside systems remain at-least-once; an outbox is next on the roadmap.</p></div>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="work reveal">
+        <div class="row">
+          <div class="top"><p class="label">№7 — MARL</p><a class="repo" href="https://github.com/debarshi29/Deep-Reinforcement-Learning-DA346/tree/main/DRL_Final%20Project" target="_blank" rel="noopener" aria-label="GitHub repository: NET-LINK" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: NET-LINK: Self-Healing Drone Swarms"></button></div>
           <div class="main">
           <h3>NET-LINK: <span class="nb">Self-Healing</span> Drone Swarms</h3>
           <p class="copy">A multi-agent Deep RL framework for autonomous communication relays. Five agents coordinate to maintain connectivity under physics and energy constraints using MAPPO.</p>
@@ -309,101 +405,69 @@
           </div>
         </div></div>
       </article>
-
-      <article class="work reveal">
-        <div class="row">
-          <div class="top"><p class="label">№6 — DISTRIBUTED SYSTEMS</p><a class="repo" href="https://github.com/debarshi29/Distributed-Large-Language-Models" target="_blank" rel="noopener" aria-label="GitHub repository: Distributed LLM Inference Engine" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Distributed LLM Inference Engine"></button></div>
-          <div class="main">
-          <h3>Distributed LLM Inference Engine</h3>
-          <p class="copy">Distributed inference cluster for DeepSeek R1 and Llama 3.2B using model parallelism, increasing throughput 2–4×.</p>
-          <ul class="tags"><li>C++</li><li>Python</li><li>CUDA</li><li>Distributed Computing</li></ul>
-          </div>
-          <div class="stat"><p class="num">2–4×</p><p class="label">THROUGHPUT</p></div>
-        </div>
-        <div class="more"><div class="more-in">
-          <div class="steps"><ol>
-              <li>prompt</li>
-              <li><b>→</b> tensor ∥ pipeline split</li>
-              <li><b>→</b> CUDA compute/comm overlap</li>
-              <li><b>→</b> 2–4× tokens/s</li>
-            </ol></div>
-          <div class="cols">
-            <div><h4 class="label">Parallelism Strategy</h4><p>Tensor parallelism splits individual weight matrices across nodes; pipeline parallelism stages micro-batches to keep all GPUs saturated. CUDA kernels overlap inter-node communication with compute.</p></div>
-            <div><h4 class="label">Cluster &amp; Results</h4><p>Implemented in C++ with Python bindings for both DeepSeek R1 and Llama 3.2B. The 2–4× throughput gain over single-GPU baselines scales with model size — larger models see the higher end of the range.</p></div>
-          </div>
-        </div></div>
-      </article>
-
-      <article class="work reveal">
-        <div class="row">
-          <div class="top"><p class="label">№7 — NLP</p><a class="repo" href="https://github.com/debarshi29/Deep-Learning-based-Document-Summarization-and-Question-Answering" target="_blank" rel="noopener" aria-label="GitHub repository: Document Intelligence" title="GitHub repository"><svg><use href="#i-github"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-label="Details: Deep Learning Document Intelligence"></button></div>
-          <div class="main">
-          <h3>Deep Learning Document Intelligence</h3>
-          <p class="copy">GRU-based Seq2Seq model for summarization and fine-tuned DistilBERT for extractive QA.</p>
-          <ul class="tags"><li>NLP</li><li>DistilBERT</li><li>Transformers</li></ul>
-          </div>
-          
-        </div>
-        <div class="more"><div class="more-in">
-          <div class="steps"><ol>
-              <li>docs</li>
-              <li><b>→</b> GRU seq2seq (summary) ∥ DistilBERT (QA)</li>
-            </ol></div>
-          <div class="cols">
-            <div><h4 class="label">Model Architecture</h4><p>GRU-based encoder-decoder for abstractive summarization with attention. DistilBERT fine-tuned on SQuAD 2.0 for extractive span-prediction QA — two heads, one pipeline.</p></div>
-            <div><h4 class="label">Dataset &amp; Pipeline</h4><p>CNN/DailyMail corpus for summarization; Natural Questions for QA. The pipeline accepts single or multi-document input, routing to the right model head by task type.</p></div>
-          </div>
-        </div></div>
-      </article>
       
 
     </div>
   </div>
 </section>
 
+<!-- Filled by script.js from reads.json (edited by hand) and posts.json (updated daily by the Action). -->
+<section class="band" id="ch-read">
+  <div class="wrap chapter">
+    <header class="head reveal"><p class="label">№4</p><h2>Reading</h2></header>
+    <div class="body">
+      <h3 class="label sub reveal">CURRENTLY READING</h3>
+      <div class="reads reveal" id="reads" data-more="reads"></div>
+      <div class="sub-row reveal"><h3 class="label sub">READ OF THE DAY</h3><button class="btn btn-ghost" type="button" id="shuffle" hidden>Shuffle</button></div>
+      <div class="reveal" id="daily" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="ch-notes">
   <div class="wrap chapter">
-    <header class="head reveal"><p class="label">№4</p><h2>Writing</h2></header>
+    <header class="head reveal"><p class="label">№5</p><h2>Writing</h2></header>
     <div class="paper reveal">
-      <ul>
+      <ul data-more="notes">
         <li class="note"><span class="label">N·01</span><h3>What a 120B model gets wrong about tool calling</h3><span class="label">In progress</span></li>
         <li class="note"><span class="label">N·02</span><h3>Hypergraphs as market structure — notes from THGNN-MaGNet</h3><span class="label">In progress</span></li>
         <li class="note"><span class="label">N·03</span><h3>Reading the wiring: getting started in mechanistic interpretability</h3><span class="label">In progress</span></li>
       </ul>
-      <p class="after">First notes shipping soon.</p>
+      <p class="after">First notes shipping soon.<button class="fn" type="button" aria-expanded="false" aria-controls="fn-4" aria-label="Footnote 4">[4]</button></p><small class="fn-note" id="fn-4" hidden>[4] “Soon” is load-bearing.</small>
     </div>
   </div>
 </section>
 
 <section class="band" id="ch-skills">
   <div class="wrap chapter">
-    <header class="head reveal"><p class="label">№5</p><h2>Technical Arsenal</h2></header>
+    <header class="head reveal"><p class="label">№6</p><h2>Technical Arsenal</h2></header>
     <div class="skills">
-      <div class="reveal"><h3 class="label">Languages &amp; Core</h3><ul><li>Python</li><li>SQL</li><li>R</li><li>Java</li><li>C++</li></ul></div>
+      <div class="reveal"><h3 class="label">Languages &amp; Core</h3><ul><li>Python</li><li>SQL</li><li>Rust</li><li>Java</li></ul></div>
       <div class="reveal"><h3 class="label">Data &amp; Cloud</h3><ul><li>Databricks</li><li>PySpark</li><li>MLflow</li><li>Azure</li><li>GCP</li><li>Pandas</li><li>Polars</li><li>Dask</li></ul></div>
-      <div class="reveal"><h3 class="label">GenAI, ML &amp; Graph</h3><ul><li>LangGraph</li><li>LangChain</li><li>LangMem</li><li>MCP</li><li>PyTorch</li><li>Scikit-Learn</li><li>XGBoost</li><li>Bayesian MCMC</li><li>Graph Neural Networks</li></ul></div>
+      <div class="reveal"><h3 class="label">GenAI, ML &amp; Graph</h3><ul><li>LangGraph</li><li>LangChain</li><li>LangMem</li><li>MCP</li><li>PyTorch</li><li>Scikit-Learn</li><li>XGBoost</li><li>Graph Neural Networks</li></ul></div>
       <div class="reveal"><h3 class="label">MLOps &amp; Serving</h3><ul><li>FastAPI</li><li>Docker</li><li>Langfuse</li><li>Redis</li><li>Qdrant</li><li>Weaviate</li><li>Neo4j</li><li>Streamlit</li></ul></div>
+      <div class="reveal wide"><h3 class="label">System Design &amp; Distributed Systems</h3><ul><li>HLD, LLD &amp; ADRs</li><li>Idempotency</li><li>Event Ordering</li><li>Fault Tolerance</li><li>Retries &amp; DLQs</li><li>Reconciliation</li><li>Observability</li><li>Chaos Testing</li></ul></div>
     </div>
   </div>
 </section>
 
 <section class="band" id="ch-edu">
   <div class="wrap chapter">
-    <header class="head reveal"><p class="label">№6</p><h2>Education</h2></header>
-    <ul class="rows">
+    <header class="head reveal"><p class="label">№7</p><h2>Education</h2></header>
+    <ul class="rows" data-more="degree">
       <li class="entry reveal"><p class="label">JULY 2024 — JULY 2026</p><div><h3>M.Sc. in Big Data Analytics</h3><p>RKMVERI</p></div></li>
       <li class="entry reveal"><p class="label">SEPT 2021 — JULY 2024</p><div><h3>B.Sc. in Mathematics (Honors)</h3><p>RKM Vivekananda Centenary College</p></div></li>
     </ul>
   </div>
   <div class="wrap chapter" id="ch-ach">
-    <header class="head reveal"><p class="label">№7</p><h2>Honors</h2></header>
-    <ul class="rows">
+    <header class="head reveal"><p class="label">№8</p><h2>Honors</h2></header>
+    <ul class="rows" data-more="honor">
       <li class="entry reveal"><p class="label">2025</p><div><h3>IEEE WCONF Publication</h3><p>Real Time Trade Settlement for the US Market</p><p>Published in the 3rd World Conference on Communication &amp; Computing.</p><a class="link" href="https://doi.org/10.1109/WCONF64849.2025.11233239" target="_blank" rel="noopener">VIEW DOI ↗</a></div></li>
       <li class="entry reveal"><p class="label">2024</p><div><h3>Qualified IIT JAM — Mathematics</h3><p>Conducted by IIT Madras</p><p>Cleared IIT JAM 2024 in Mathematics (February 2024), securing eligibility for master's programs at IITs.</p></div></li>
     </ul>
   </div>
   <div class="wrap chapter" id="ch-vol">
-    <header class="head reveal"><p class="label">№8</p><h2>Volunteering</h2></header>
+    <header class="head reveal"><p class="label">№9</p><h2>Volunteering</h2></header>
     <ul class="rows">
       <li class="entry reveal"><p class="label">JANUARY 2026</p><div><h3>Event Lead: CodeCraft</h3><p>Perceptron 26 · RKMVERI Annual Tech Fest</p><p>Spearheaded the flagship hackathon "CodeCraft", managing logistics, problem statements, and participant coordination for 300+ attendees.</p></div></li>
     </ul>
@@ -426,8 +490,10 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
+    <button class="ferris" id="ferris" type="button" aria-label="Ferris the crab"><span class="says" role="status"></span><svg aria-hidden="true"><use href="#i-ferris"/></svg></button>
     <p>© 2026 DEBARSHI CHAKRABORTY</p>
-    <button type="button" data-palette><i class="status" aria-hidden="true"></i>SYSTEM ONLINE · <kbd>⌘K</kbd></button>
+    <button type="button" data-palette><i class="status" aria-hidden="true"></i><span id="status">SYSTEM ONLINE</span> · <kbd>⌘K</kbd></button>
+    <p class="print-only">You printed a website. Respect.</p>
   </div>
 </footer>
 
@@ -435,7 +501,8 @@
   <div class="pal-bar"><span>D. CHAKRABORTY · CONSOLE</span><button type="button" id="pal-close">ESC TO CLOSE</button></div>
   <input id="pal-input" type="text" placeholder="Type a command…" aria-label="Type a command" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list">
   <ul id="pal-list" role="listbox" aria-label="Commands"></ul>
-  <p id="pal-empty" hidden>Nothing matches that.</p>
+  <p id="pal-empty" hidden>Nothing matches that. Try help.</p>
+  <pre id="pal-out" role="status" hidden></pre>
   <div class="pal-keys"><span>↑↓ Navigate</span><span>↵ Run</span><span>ESC Close</span></div>
 </dialog>
 

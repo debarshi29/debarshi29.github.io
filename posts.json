@@ -1,0 +1,1169 @@
+{
+ "posts": [
+  {
+   "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/figure_1_hd-scaled.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/All-PyTorch-Blog-_-Social-Images-15.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/All-PyTorch-Blog-_-Social-Images-13.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/All-PyTorch-Blog-_-Social-Images-14.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "PyTorch 2.16 Release Blog",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/PyTorch-2.16-Release-Graphic-2.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/PTFA-Announcement-1200x628-1.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/unnamed.png",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Save the Dates for PyTorch Conferences in 2027",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/PyTorch-Foundation-Conferences-2027-Save-the-Date.jpg",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Region-Aware Masking for Accent-Robust Cross-Lingual Text-to-Speech",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2610.07524",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "source": "Netflix Research",
+   "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+   "image": "https://miro.medium.com/v2/resize:fit:1200/1*E2ob2QP9sJ3EPb0pAXgrLA.png",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Louder, Longer, Livelier: Acoustic Shortcuts and Underspecified Rationales in Speech LLM Judges",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2609.36979",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "SpeechCritic: Learning a Diagnostic Speech Judge from Limited Human Preferences",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2609.34582",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "TQLite: Multi-LLM Jury Guided Distillation for Real-time MQM Translation Quality Evaluation",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2608.02975",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Align Then Reason: A Multimodal Lip-Sync Judge for Dubbing",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2610.00825",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Telling Is Not Seeing: Textual Personas Rarely Make Vision–Language Models Answer Like the People They Describe",
+   "source": "Netflix Research",
+   "url": "https://arxiv.org/abs/2610.39331v1",
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "GenPage: Towards End-to-End Generative Homepage Construction at Netflix",
+   "source": "Netflix Research",
+   "url": "https://dl.acm.org/doi/10.1145/3773078.3831915",
+   "image": null,
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+   "image": "https://sebastianraschka.com/images/blog/2026/attention-in-open-weight-llms/llm-architectures-2026.jpeg",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+   "image": "https://sebastianraschka.com/images/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer/figure-01-local-llm-architectures.webp",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Ahead of AI to Go: A Little Podcast for Your Commute",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
+   "image": "https://sebastianraschka.com/images/blog/2026/ahead-of-ai-to-go/podcast.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Muse Glimmer 1.5 vs. Qwen4",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+   "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/muse-glimmer-1-5-30b.webp",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "source": "Sebastian Raschka",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "image": "https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Mistral 5 Architecture Notes",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+   "image": "https://sebastianraschka.com/images/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash/intelligence-and-efficiency.webp",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "We Have HR Departments. How About Cybersecurity Departments?",
+   "source": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
+   "image": "https://sebastianraschka.com/images/logos/photo-2021-08-25_compressed.jpg",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2c5cb3e86a230c00b1d4f0_eng-roi.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "What classic machine learning finds in your eval scores",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2b54650551b1bf1ccdba18_Classic%20ML%20Evals.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b22c01fc02c62b495838a21_6b22bffea7682fcdd89861b9_raven-1-technical-cover-dark.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6a721efd85dd9bddd55ffc32_Customer%20Experience%20(CX)%20Agents%20in%20Production%20V2.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6a60d3691d5b4683f5396ac5_purple-77%20characters%20max.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Everything You Need to Take an Agent to Production",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2bf99fd663a99601e6b2e5_6b2bf95bdb548fe06a45114e_production-agent-cover.png",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "How current models misbehave",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b260dd81a861bb24da82c65_6b260da48f8355df35fa8842_how-current-models-misbehave-cover.png",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "How to Build a Company Coding Agent with LangSmith",
+   "source": "LangChain",
+   "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+   "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2ae0198c75ba7db16cc108_6b2adf96a0e94db628fa930a_coding-agent-cover.png",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Astryx: Building a Design System With the Community",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "A Framework for Anonymizing Unstructured Data",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/A-Framework-For-Anonymizing-Unstructured-Data-1.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Exploring-AI-Assisted-Privacy-Vulnerability-Discovery.png",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-Meta.png",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/OHTTP-at-Meta.png",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Battery Life Engineering for AI Glasses",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Tech-Podcast-87-Battery-Life-Engineering-for-AI-Glasses-1.png",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Meta Is Contributing Velox to the Linux Foundation",
+   "source": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+   "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Velox-Foundation-1.png",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "How many neurons does a model use to store someone’s birthday?",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+   "image": "https://transformer-circuits.pub/2026/birthyears/share.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Circuits Updates — December 2026",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/december-update/index.html",
+   "image": "https://transformer-circuits.pub/2026/december-update/index.html",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Interpretability team priorities update",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "image": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Circuits Updates — October 2026",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/october-update/index.html",
+   "image": "https://transformer-circuits.pub/2026/october-update/index.html",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Characterizing interference weights in a tiny language model",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+   "image": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+   "date": "2026-08-21"
+  },
+  {
+   "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/workspace/index.html",
+   "image": "https://transformer-circuits.pub/2026/workspace/index.html",
+   "date": "2026-07-06"
+  },
+  {
+   "title": "Circuits Updates — June 2026",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/june-update/index.html",
+   "image": "https://transformer-circuits.pub/2026/june-update/index.html",
+   "date": "2026-06-30"
+  },
+  {
+   "title": "Circuits Updates — May 2026",
+   "source": "Transformer Circuits",
+   "url": "https://transformer-circuits.pub/2026/may-update/index.html",
+   "image": "https://transformer-circuits.pub/2026/may-update/index.html",
+   "date": "2026-06-01"
+  },
+  {
+   "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-1200x600.jpg",
+   "date": ""
+  },
+  {
+   "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
+   "date": ""
+  },
+  {
+   "title": "Using decision models with A2UI",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-1200x600.png",
+   "date": ""
+  },
+  {
+   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemma_rlft_pareto_headline_light.2e16d0ba.fill-1200x600.png",
+   "date": ""
+  },
+  {
+   "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2.2e16d0ba.fill-1200x600.png",
+   "date": ""
+  },
+  {
+   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-1200x600.png",
+   "date": ""
+  },
+  {
+   "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+   "date": ""
+  },
+  {
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "source": "Google Developers",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg",
+   "date": ""
+  },
+  {
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "image": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Seven security projects for defenders to start now",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "image": "https://assets.claude.com/f397b57f008b4cf35a7d4a64a44668f87e7b6b01.png?rect=3%2C0%2C1194%2C627&w=1200&h=630&fit=crop",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "image": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+   "image": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "image": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "How to evaluate new models: four best practices from six teams",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "image": "https://claude.com/resources/articles/how-teams-evaluate-new-models/opengraph-image/og",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "How T-Mobile uses Claude to reimagine the customer experience",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+   "image": "https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The path to an AI-native SDLC: where and how to start",
+   "source": "Claude",
+   "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "image": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB43SQNKB7JKCEXRGAAV7.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRPR2K4WF7WW1R77VWVXS.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Introducing global rate limiting",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Observing BGP during an RPKI outage",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA504YM7XAEJE7CPTZARF1QZ.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "A year in milliseconds: 2026 Radar Year in Review",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y49ZS85M83HP79W72V1HSP.png",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1GmNPxrS3qwhYU0t43dsaa/0df53811b9acf8f9699ace630362f112/performance-factory-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "Inside the Codex sandbox",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/inside-the-codex-sandbox",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1PnylD7lJwgUw7jYNP8wLh/7fa5553001136f3982e8d4db44146de3/inside-the-codex-sandbox-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Scaling Git at OpenAI",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/scaling-git-at-openai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CMZECnCACxZO52Dqy7SnB/d7451310a4c165a396517dc7387b9b71/scaling-git-at-openai-seo-card.png?w=1600&h=900&fit=fill",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1p8WL4wct7MU8nnw6609WL/6ae794fe4cc93d37cc095d4d45730669/scaling-storage-one-billion-users-part-two-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-10-23"
+  },
+  {
+   "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/building-chatgpt-ad-stack",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/GsY5RrFvT4ZOnPC3oZUya/e3168194d55c5d9c8060ce5c5ba6c3ed/building-chatgpt-ad-stack-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-10-21"
+  },
+  {
+   "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5D3TSOEPUfq7vsrX6Vsp0Q/3ac45b90943bcbcdd0eac9b80e0f679a/SEO.png?w=1600&h=900&fit=fill",
+   "date": "2026-09-11"
+  },
+  {
+   "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+   "source": "OpenAI Engineering",
+   "url": "https://openai.com/index/jalapeno-first-results",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OsuPfmq6Km8mvw4podaWa/be9c8ec1bc37f6a3bd177da03a7fe03f/SEO_Card__2_.png?w=1600&h=900&fit=fill",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop.webp",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nemotron-decision-featured.webp",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Flexible Floating Point Precision and Analysis in CCCL",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cccl-floating-point-featured.webp",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Auto-Ontology.gif",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1.webp",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/torch-tensorrt-rtx-diffusion-featured.webp",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/holoscan-finance-market-data-cover.webp",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+   "source": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills.webp",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Orchestrating Robot Rollouts with Ray",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/physical-ai-robot-rollouts",
+   "image": "https://images.ctfassets.net/xjan103pcp94/2J92GxdU5q0LsHKVgo4jen/a56394da192901551abc37d4a32bc10f/Orchestrating_Robot_Rollouts_with_Ray.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Migrating our Claude Code traffic from Opus to self-hosted GLM",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/migrating-claude-code-traffic",
+   "image": "https://images.ctfassets.net/xjan103pcp94/saTQPqZdJIQFUHHnrDCfn/51c67ad8bf634ba849bd402ae165c951/migrating-claude-code-traffic-opus-self-hosted-glm.png",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "We’re staying independent to build a full-stack AI cloud",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform",
+   "image": "https://images.ctfassets.net/xjan103pcp94/1RtJutSWGGQyI9meoBCOgw/ccdef168e5d451da8b0c9ae9386d2b36/social_card_1500x1000.png",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Enabling Mid-Epoch Training Resumption with Ray Train",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/mid-epoch-resumption-ray-train",
+   "image": "https://images.ctfassets.net/xjan103pcp94/4TIybwDmnFOagzpbRYW7GD/1aab18012a231b54cccc804e2d3e2150/Enabling_Mid-Epoch_Training_Resumption_with_Ray_Train.png",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Ray Train: Diagnosing GPU Starvation in Model Training with Data Ingest Observability",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/diagnosing-gpu-starvation-with-ray-train",
+   "image": "https://images.ctfassets.net/xjan103pcp94/4UnYL4v1LdYl6VYLJFBOsN/36d1e3f01439345dd82ffe3f1e630b85/ray_train_observability.png",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Real-time inference for JEPA world model architectures with Ray",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/real-time-inference-for-jepa-world-models-ray-anyscale",
+   "image": "https://images.ctfassets.net/xjan103pcp94/6vnw3Qyt9rUo9lTfzxwqJW/157ed8fc53497d5df102483b5f1a5fa8/JEPA_blog.png",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Donating KubeRay to the CNCF",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/donate-kuberay-cncf",
+   "image": "https://images.ctfassets.net/xjan103pcp94/5B93PEUBZLNZTWnhOrL9tZ/2e021011ac03276b725e5ffd946e7c48/Donating_KubeRay_to_the_CNCF.png",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "How Lila Sciences and Anyscale Scaled GLM-5.3-Flash Training to 1M tokens",
+   "source": "Anyscale (Ray)",
+   "url": "https://anyscale.com/blog/lila-sciences-anyscale-glm-training-one-million-tokens",
+   "image": "https://images.ctfassets.net/xjan103pcp94/4UnfGrZlZyKRBMsd2jSreK/05b0b3cd8d2c9ad962448365782fb980/Lila_x_SkyRL.png",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "Bitter Lesson-proof primitives for building trustworthy agents",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+   "image": "https://pydantic.dev/articles/trustworthy-agent-primitives/og.png?v=46b47cd90f",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Quality gates for AI agents: block a release when evals fail",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+   "image": "https://pydantic.dev/articles/ai-agent-quality-gates/og.png?v=27d94b921f",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "How to choose the right LLM for your AI agent",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+   "image": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents/og.png?v=5ac7a79e08",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Give every team LLM access without sharing API keys",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/llm-access-without-shared-api-keys",
+   "image": "https://pydantic.dev/articles/llm-access-without-shared-api-keys/og.png?v=65bd1a5d2d",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Pax 1.0 and Pydantic AI Harness 1.0: from Code Puppy to 100 parallel agents",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/pax-harness-1-0",
+   "image": "https://pydantic.dev/articles/pax-harness-1-0/og.png?v=efeda6a0c3",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Introducing Frontend Observability in Logfire: from the slow page to the query behind it",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/frontend-observability-launch",
+   "image": "https://pydantic.dev/articles/frontend-observability-launch/og.png?v=b77bf55243",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Building domain-specific terminal agents with Pax, Monty, and your existing skills",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/domain-specific-agents-pax-claude-skills",
+   "image": "https://pydantic.dev/articles/domain-specific-agents-pax-claude-skills/og.png?v=7aa5883a2d",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Hatchet is now a durable execution engine for Pydantic AI",
+   "source": "Pydantic",
+   "url": "https://pydantic.dev/articles/hatchet-pydantic-ai",
+   "image": "https://pydantic.dev/articles/hatchet-pydantic-ai/og.png?v=1633013fe6",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "September 29 Outage Incident Report: What we learnt",
+   "source": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
+   "image": "https://images.ctfassets.net/p762jor363g1/5Pj1XJpttH7jTwoNtzp0JK/6fe349c743b3f334580c783ee71b7804/tools-orange-c-cream.png",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "When Can You Ship on Offline Evals Alone?",
+   "source": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
+   "image": "https://images.ctfassets.net/p762jor363g1/4w1jduYhnyiLjUjI8Ar3ZH/e354d444350d376d11dbde38a9213272/2.1__1_.png",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "AI Product Management at Spotify: A View From Three Angles",
+   "source": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/",
+   "image": "https://images.ctfassets.net/p762jor363g1/7JMJtDP8v7jK1szCeMXxlc/7338f41ab1912be8a0d0b077dc700cf7/2__3_.png",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
+   "source": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/",
+   "image": "https://images.ctfassets.net/p762jor363g1/6W7dL3t2a6sqZOSWM99yfq/764a49205da0ce14b47648043fddde3a/Option_12.png",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "Introducing: Spotify Technology. Proven at Spotify, now yours.",
+   "source": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/10/introducing-spotify-technology-proven-at-spotify-now-yours/",
+   "image": "https://images.ctfassets.net/p762jor363g1/2B7gdYAWreSwbjLysCS0Dw/66f7d6a732b1618a8d4f046ca5d1cf63/spotify-technology-sting-loop.gif",
+   "date": "2026-10-08"
+  },
+  {
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "source": "GitHub",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "source": "GitHub",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "What if your data analytics agent can learn in between requests?",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Highlights from Git 2.98",
+   "source": "GitHub",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "source": "GitHub",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/ml-compilers-at-js/",
+   "image": "https://blog.janestreet.com/ml-compilers-at-js/featimg.png",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Writing a DSL for high performance parallel programming in OxCaml",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/",
+   "image": "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/spmd.png",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "Our software engineering interviews are changing (a little)",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/",
+   "image": "https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/featimg.jpg",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "Flex Model: an event-driven feature engineering system",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/flex-model-an-event-driven-feature-engineering-system/",
+   "image": "https://blog.janestreet.com/flex-model-an-event-driven-feature-engineering-system/featimg.png",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "Building and testing a config management orchestrator for Windows",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/config-management-orchestrator-for-windows/",
+   "image": "https://blog.janestreet.com/config-management-orchestrator-for-windows/featimg.png",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Scaling and benchmarking a critical message bus using a new indexing strategy",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/scaling-and-benchmarking-a-critical-message-bus/",
+   "image": "https://blog.janestreet.com/scaling-and-benchmarking-a-critical-message-bus/image1.png",
+   "date": "2026-10-05"
+  },
+  {
+   "title": "How recurring network maintenance exposed 6 bugs",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/how-recurring-network-maintenance-exposed-6-bugs/",
+   "image": "https://blog.janestreet.com/how-recurring-network-maintenance-exposed-6-bugs/cover-maintenance-panel.jpg",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "Results from the ASIC puzzle",
+   "source": "Jane Street",
+   "url": "https://blog.janestreet.com/asic-puzzle-results/",
+   "image": "https://blog.janestreet.com/asic-puzzle-results/puzzle-to-stars.png",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "What’s new in AI infrastructure and orchestration in December",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-2500x2500.jpg",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "88+ top gen AI how-to guides for enterprise",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Hero_-_88_top_gen_AI_how-to_guides_for.max-2500x2500.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Business_Intelligence.max-2500x2500.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/AI__ML.max-2500x2500.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GFS___Antler_Company_blog_2436_x_1200_px.max-2500x2500.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_YOR4j3W.max-2000x2000.jpg",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-2500x2500.jpg",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+   "source": "Google Cloud AI",
+   "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/snap-rl-learning-savings-gke.max-2500x2500.png",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Announcing GeoPolars",
+   "source": "Polars",
+   "url": "https://polars.io/posts/announcing-geopolars/",
+   "image": "https://polars.io/_astro/announcing-geopolars-og.DlQseUsi_Pe2sk.png",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Filling the pipe: up to 4× faster cloud reads in Polars",
+   "source": "Polars",
+   "url": "https://polars.io/posts/fast-object-store-reads/",
+   "image": "https://polars.io/_astro/fast-object-store-reads.DC7w77SD_23hbFz.png",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Announcing Polars Nanook 0.14",
+   "source": "Polars",
+   "url": "https://polars.io/posts/polars-nanook-0-14/",
+   "image": "https://polars.io/_astro/polars-nanook-0-14-og.BFSYsGdB_Z1RGWb6.png",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Introducing Polars CLI",
+   "source": "Polars",
+   "url": "https://polars.io/posts/announcing-agentic-polars-cli/",
+   "image": "https://polars.io/_astro/aurora-oss-dark-r6-s88-K9-2400x1260.JNFQbCfp_1wMx22.png",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Polars and NVIDIA bring the GPU engine to Polars Nanook",
+   "source": "Polars",
+   "url": "https://polars.io/posts/nanook-gpu-support/",
+   "image": "https://polars.io/_astro/nanook-gpu-support.DpMSYXw9_Z2496io.png",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Announcing Polars 2.2",
+   "source": "Polars",
+   "url": "https://polars.io/posts/polars-2-2/",
+   "image": "https://polars.io/_astro/polars-2-2-og.Ccu7dAJF_4uxf6.png",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Accelerating Polars + BigQuery pipelines with the polars-bigquery package",
+   "source": "Polars",
+   "url": "https://polars.io/posts/polars-bigquery/",
+   "image": "https://polars.io/_astro/polars-bigquery.BzoWSrqg_2aWsW6.png",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Distributed Polars on Ray",
+   "source": "Polars",
+   "url": "https://polars.io/posts/ray-actors/",
+   "image": "https://polars.io/_astro/ray-actors.C0X8QLuR_1HQoSX.png",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Announcing Rust 1.101.0",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "crates.io: API changes for crate versions",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Announcing rustup 1.29.4",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Announcing Rust 1.100.1",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Enabling the parallel frontend on nightly",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Announcing Rust 1.100.0",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Google Summer of Code 2026 results",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-11-11"
+  },
+  {
+   "title": "Announcing rustup 1.29.3",
+   "source": "Rust",
+   "url": "https://blog.rust-lang.org/2026/11/03/Rustup-1.29.3/",
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "My 2026 in Agents",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/my-2026-in-agents/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "What we shipped on Docker Hub in 2026",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "How to Use Docker Sandboxes with Cline",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Docker Sandboxes Now Come with Built-in Inference",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Ito.ai is Joining Docker",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "How to Use Docker Sandboxes with Aider",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Improving GroupBy.map with Dask and Xarray",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2024/11/21/dask-detrending",
+   "image": "https://blog.dask.org/2024/11/21/dask-detrending",
+   "date": "2024-11-21"
+  },
+  {
+   "title": "Dask DataFrame is Fast Now",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2024/05/30/dask-is-fast",
+   "image": "https://blog.dask.org/2024/05/30/dask-is-fast",
+   "date": "2024-05-30"
+  },
+  {
+   "title": "High Level Query Optimization in Dask",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/08/25/dask-expr-introduction",
+   "image": "https://blog.dask.org/2023/08/25/dask-expr-introduction",
+   "date": "2023-08-25"
+  },
+  {
+   "title": "Upstream testing in Dask",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/04/18/dask-upstream-testing",
+   "image": "https://blog.dask.org/2023/04/18/dask-upstream-testing",
+   "date": "2023-04-18"
+  },
+  {
+   "title": "Do you need consistent environments between the client, scheduler and workers?",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/04/14/scheduler-environment-requirements",
+   "image": "https://blog.dask.org/2023/04/14/scheduler-environment-requirements",
+   "date": "2023-04-14"
+  },
+  {
+   "title": "Deep Dive into creating a Dask DataFrame Collection with from_map",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/04/12/from-map",
+   "image": "https://blog.dask.org/2023/04/12/from-map",
+   "date": "2023-04-12"
+  },
+  {
+   "title": "Shuffling large data at constant memory in Dask",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/03/15/shuffling-large-data-at-constant-memory",
+   "image": "https://blog.dask.org/2023/03/15/shuffling-large-data-at-constant-memory",
+   "date": "2023-03-15"
+  },
+  {
+   "title": "Managing dask workloads with Flyte",
+   "source": "Dask",
+   "url": "https://blog.dask.org/2023/02/13/dask-on-flyte",
+   "image": "https://blog.dask.org/2023/02/13/dask-on-flyte",
+   "date": "2023-02-13"
+  }
+ ],
+ "picks": {
+  "2026-12-30": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+  "2026-12-31": "https://arxiv.org/abs/2610.07524",
+  "2027-01-01": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+  "2027-01-02": "https://www.langchain.com/blog/engineering-leaders-roi",
+  "2027-01-03": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+  "2027-01-04": "https://transformer-circuits.pub/2026/birthyears/index.html",
+  "2027-01-05": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+  "2027-01-06": "https://claude.com/resources/articles/claude-3d-builds"
+ }
+}

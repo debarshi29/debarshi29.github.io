@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "type": "book",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "isbn": "9781449373320",
+      "url": "https://dataintensive.net/",
+      "note": "To understand the trade-offs beneath the distributed systems I build on."
+    },
+    {
+      "type": "book",
+      "title": "The Rust Programming Language",
+      "author": "Steve Klabnik, Carol Nichols, Chris Krycho",
+      "isbn": "9781718503106",
+      "url": "https://doc.rust-lang.org/stable/book/",
+      "note": "To learn a systems language properly, starting with ownership.",
+      "ferris": true
+    },
+    {
+      "type": "paper",
+      "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+      "author": "DeepSeek-AI",
+      "venue": "arXiv, 2026",
+      "url": "https://arxiv.org/abs/2606.19348",
+      "note": "To see how a million-token context can be made affordable."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "feeds": [
+    { "source": "PyTorch", "url": "https://pytorch.org/blog/feed/" },
+    { "source": "Netflix Research", "url": "https://research.netflix.com/rss.xml" },
+    { "source": "Sebastian Raschka", "url": "https://sebastianraschka.com/rss_feed.xml" },
+    { "source": "LangChain", "url": "https://www.langchain.com/blog/rss.xml" },
+    { "source": "Engineering at Meta", "url": "https://engineering.fb.com/feed/" },
+    { "source": "Transformer Circuits", "url": "https://transformer-circuits.pub/feed.xml" },
+    { "source": "Google Developers", "url": "https://developers.googleblog.com/rss/" },
+    { "source": "Claude", "url": "https://claude.com/resources/articles/rss.xml" },
+    { "source": "Cloudflare", "url": "https://blog.cloudflare.com/rss/" },
+    { "source": "OpenAI Engineering", "url": "https://openai.com/news/engineering/rss.xml" },
+    { "source": "NVIDIA Developer", "url": "https://developer.nvidia.com/blog/feed/" },
+    { "source": "Anyscale (Ray)", "url": "https://www.anyscale.com/rss.xml" },
+    { "source": "Pydantic", "url": "https://pydantic.dev/feed.xml" },
+    { "source": "Spotify Engineering", "url": "https://engineering.atspotify.com/feed" },
+    { "source": "GitHub", "url": "https://github.blog/engineering/feed/" },
+    { "source": "Jane Street", "url": "https://blog.janestreet.com/feed.xml" },
+    { "source": "Google Cloud AI", "url": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/" },
+    { "source": "Polars", "url": "https://polars.io/rss.xml" },
+    { "source": "Rust", "url": "https://blog.rust-lang.org/feed.xml" },
+    { "source": "Docker", "url": "https://www.docker.com/blog/feed/" },
+    { "source": "Dask", "url": "https://blog.dask.org/atom.xml" }
+  ],
+  "links": []
+}
