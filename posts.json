@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+   "source": "PyTorch",
+   "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+   "image": "https://pytorch.org/wp-content/uploads/2026/12/Faster-Muse-Spark-Open-decoding-on-AMD-MI350X-with-TLX-kernels.png",
+   "date": "2026-12-30"
+  },
+  {
    "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
    "source": "PyTorch",
    "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
@@ -48,13 +55,6 @@
    "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
    "image": "https://pytorch.org/wp-content/uploads/2026/12/unnamed.png",
    "date": "2026-12-16"
-  },
-  {
-   "title": "Save the Dates for PyTorch Conferences in 2027",
-   "source": "PyTorch",
-   "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
-   "image": "https://pytorch.org/wp-content/uploads/2026/12/PyTorch-Foundation-Conferences-2027-Save-the-Date.jpg",
-   "date": "2026-12-11"
   },
   {
    "title": "Region-Aware Masking for Accent-Robust Cross-Lingual Text-to-Speech",
@@ -173,7 +173,7 @@
    "source": "LangChain",
    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
    "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2c5cb3e86a230c00b1d4f0_eng-roi.png",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
    "title": "What classic machine learning finds in your eval scores",
@@ -820,6 +820,13 @@
    "date": "2026-10-08"
   },
   {
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "source": "GitHub",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
    "source": "GitHub",
    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
@@ -867,13 +874,6 @@
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
    "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
    "date": "2026-12-17"
-  },
-  {
-   "title": "How to use evals to make GitHub Copilot more effective",
-   "source": "GitHub",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
-   "date": "2026-12-16"
   },
   {
    "title": "We're building a new ML compilers team at Jane Street, and we're hiring!",
@@ -1100,6 +1100,13 @@
    "date": "2026-11-03"
   },
   {
+   "title": "6 Best Tools to Pair with Claude Code",
+   "source": "Docker",
+   "url": "https://www.docker.com/blog/best-tools-claude-code/",
+   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
+   "date": "2026-12-30"
+  },
+  {
    "title": "My 2026 in Agents",
    "source": "Docker",
    "url": "https://www.docker.com/blog/my-2026-in-agents/",
@@ -1147,13 +1154,6 @@
    "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
    "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
    "date": "2026-12-09"
-  },
-  {
-   "title": "How to Use Docker Sandboxes with Aider",
-   "source": "Docker",
-   "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
-   "image": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png",
-   "date": "2026-12-08"
   },
   {
    "title": "Improving GroupBy.map with Dask and Xarray",
@@ -1220,6 +1220,7 @@
   "2027-01-03": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
   "2027-01-04": "https://transformer-circuits.pub/2026/birthyears/index.html",
   "2027-01-05": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-  "2027-01-06": "https://claude.com/resources/articles/claude-3d-builds"
+  "2027-01-06": "https://claude.com/resources/articles/claude-3d-builds",
+  "2027-01-07": "https://www.uber.com/in/en/blog/hidden-llm-backdoors/"
  }
 }
