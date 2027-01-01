@@ -113,6 +113,13 @@
    "date": "2026-11-17"
   },
   {
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "source": "Sebastian Raschka",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "image": "https://substackcdn.com/image/fetch/$s_!LuOy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png",
+   "date": "2026-12-31"
+  },
+  {
    "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
    "source": "Sebastian Raschka",
    "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
@@ -162,32 +169,25 @@
    "date": "2026-12-16"
   },
   {
-   "title": "We Have HR Departments. How About Cybersecurity Departments?",
-   "source": "Sebastian Raschka",
-   "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
-   "image": "https://sebastianraschka.com/images/logos/photo-2021-08-25_compressed.jpg",
-   "date": "2026-12-15"
-  },
-  {
    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
    "source": "LangChain",
    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
    "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2c5cb3e86a230c00b1d4f0_eng-roi.png",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "title": "What classic machine learning finds in your eval scores",
    "source": "LangChain",
    "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
    "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2b54650551b1bf1ccdba18_Classic%20ML%20Evals.png",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
    "title": "How we built raven-1 to evaluate million-token agent trajectories",
    "source": "LangChain",
    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
    "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b22c01fc02c62b495838a21_6b22bffea7682fcdd89861b9_raven-1-technical-cover-dark.png",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
    "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
@@ -1221,6 +1221,7 @@
   "2027-01-04": "https://transformer-circuits.pub/2026/birthyears/index.html",
   "2027-01-05": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
   "2027-01-06": "https://claude.com/resources/articles/claude-3d-builds",
-  "2027-01-07": "https://www.uber.com/in/en/blog/hidden-llm-backdoors/"
+  "2027-01-07": "https://www.uber.com/in/en/blog/hidden-llm-backdoors/",
+  "2027-01-08": "https://blog.cloudflare.com/tepd-disaggregation/"
  }
 }
